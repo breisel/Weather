@@ -12,7 +12,7 @@
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 10px 30px #243b5b12}.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:18px}.search{display:flex;gap:8px;flex:1;min-width:220px}.search input{width:100%;background:#fff;border:1px solid #cbd6e4;color:var(--text);border-radius:11px;padding:11px 13px;font:inherit;outline:none}.search input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #1769aa18}button{border:1px solid #cbd6e4;background:#f4f7fb;color:#26364a;padding:10px 14px;border-radius:11px;font:inherit;font-weight:650;cursor:pointer;transition:.15s}button:hover{filter:brightness(.97);transform:translateY(-1px)}button.primary{background:linear-gradient(135deg,#237c91,#435cb4);color:white;border:0}button:disabled{opacity:.5;cursor:wait;transform:none}
 .locline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 17px;flex-wrap:wrap}.location{font-size:21px;font-weight:750}.sub{color:var(--muted);font-size:12px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}.metric{background:#f7f9fc;border:1px solid var(--line);border-radius:15px;padding:15px;min-height:112px}.metric .label{font-size:12px;color:var(--muted)}.metric .value{font-size:clamp(23px,3vw,31px);font-weight:800;letter-spacing:-.04em;margin:5px 0 0}.metric .hint{font-size:11px;color:var(--muted);margin-top:3px}.unit{font-size:13px;color:var(--muted);font-weight:500}
 .controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:20px 0 12px}.seg{display:flex;background:#edf2f8;border:1px solid var(--line);padding:4px;border-radius:12px;gap:3px}.seg button{border:0;background:transparent;padding:8px 13px;color:var(--muted);font-size:13px}.seg button.active{background:#245d91;color:white;box-shadow:0 2px 6px #1c293922}.legend{display:flex;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:11px}.legend span{display:inline-flex;align-items:center;gap:5px}.swatch{width:9px;height:9px;border-radius:3px;display:inline-block}
-.chartbox{background:#fff;border:1px solid var(--line);border-radius:15px;padding:12px 10px 9px;overflow:hidden}.charthead{display:flex;justify-content:space-between;align-items:center;padding:3px 8px 8px;gap:12px;flex-wrap:wrap}.charthead strong{font-size:14px}.charthead small{color:var(--muted)}.chartscroll{width:100%;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#8296ae #e8edf4;-webkit-overflow-scrolling:touch}.chartscroll::-webkit-scrollbar{height:10px}.chartscroll::-webkit-scrollbar-track{background:#e8edf4;border-radius:99px}.chartscroll::-webkit-scrollbar-thumb{background:#8296ae;border-radius:99px}canvas{display:block;height:300px}
+.chartbox{background:#fff;border:1px solid var(--line);border-radius:15px;padding:12px 10px 9px;overflow:hidden}.charthead{display:flex;justify-content:space-between;align-items:center;padding:3px 8px 8px;gap:12px;flex-wrap:wrap}.charthead strong{font-size:14px}.charthead small{color:var(--muted)}.chartviewport{position:relative;width:100%}.axislabels{position:absolute;z-index:2;left:0;top:0;width:48px;height:390px;pointer-events:none;background:#fff}.centerline{position:absolute;z-index:3;left:50%;top:0;bottom:0;border-left:2px solid #d14d5a;pointer-events:none}.centerreadout{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 12px 10px;padding:10px 13px;border:1px solid #b8dfe0;border-radius:10px;background:#effafa}.centerreadout .caption{font-size:11px;color:#58727a}.centerreadout .reading{font-size:22px;font-weight:800;color:#247f83}.centerreadout .when{font-size:12px;color:#48616a}.chartscroll{width:100%;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#8296ae #e8edf4;-webkit-overflow-scrolling:touch}.chartscroll::-webkit-scrollbar{height:10px}.chartscroll::-webkit-scrollbar-track{background:#e8edf4;border-radius:99px}.chartscroll::-webkit-scrollbar-thumb{background:#8296ae;border-radius:99px}canvas{display:block;height:300px}
 .scrollhint{display:flex;justify-content:space-between;gap:8px;padding:6px 8px 0;color:var(--muted);font-size:10px}.scrollhint b{color:var(--cyan);font-weight:700}
 .alerts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.alertbox{border:1px solid var(--line);border-radius:14px;background:#f7f9fc;padding:14px}.alertbox h3{font-size:13px;margin:0 0 9px}.alertitem{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid #e1e7ef;font-size:12px}.alertitem:first-of-type{border-top:0}.level{font-size:11px;font-weight:800;border-radius:999px;padding:3px 8px;white-space:nowrap}.normal{background:#d8f2e5;color:#08633f}.mild{background:#fff0bf;color:#805400}.caution{background:#ffe0c2;color:#963d00}.danger{background:#ffd9e1;color:#a30e32}
 .foot{margin-top:17px;color:var(--muted);font-size:11px;line-height:1.7}.status{font-size:12px;color:var(--muted);min-height:19px}.error{color:#b51235}.loading{opacity:.6;pointer-events:none}
@@ -56,30 +56,13 @@ canvas{height:390px}
 .normal{background:#e2f2e5;color:#216c3e}.mild{background:#fff1c9;color:#805b00}.caution{background:#ffe5d5;color:#9b4c1b}.danger{background:#fbdde1;color:#a52d3e}
 .foot{padding:0 4px}
 @media(max-width:760px){.top{padding:14px 16px}.wrap{padding-bottom:20px}.panel{padding:0 9px}.metrics{grid-template-columns:repeat(2,1fr)}canvas{height:370px}.toolbar{padding:9px}}
-
-/* Portrait-first, timeline interaction inspired by the supplied reference */
-html,body{min-height:100%;background:#edf2f3}
-.wrap{width:min(100%,480px);max-width:480px;min-height:100vh;margin:0 auto;padding:0 0 24px;background:#f4f7f7;box-shadow:0 0 28px #263d4812}
-.top{padding:12px 15px;margin:0;background:#39aaa9;min-height:62px}
-.brand{gap:8px}.logo{width:36px;height:36px;font-size:19px}.eyebrow{font-size:9px}.brand h1{font-size:18px}.topright{display:none}
-.panel{padding:0 10px}.toolbar{margin:9px 0;padding:8px;gap:6px}.search{min-width:0}.search input{padding:9px;font-size:13px}.toolbar button{padding:9px 10px;font-size:12px}
-#topStatus{font-size:10px!important;padding:7px 9px!important;margin-bottom:8px!important}
-.locline{padding:8px 10px;margin-bottom:8px}.location{font-size:17px}.locline .sub{font-size:10px}
-.metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:8px}.metric{min-height:68px;padding:8px 10px;border-radius:9px}.metric .label{font-size:10px}.metric .value{font-size:21px;margin:1px 0}.metric .hint{font-size:9px;margin:0}
-.controls{margin:7px 0;padding:7px 9px;border-radius:9px}.legend{gap:8px;font-size:10px}
-.chartbox{padding:7px 0 5px;border-radius:10px}.charthead{padding:2px 10px 5px}.charthead strong{font-size:13px}.charthead small{font-size:9px}
-.selectedTime{display:grid;grid-template-columns:1fr auto;align-items:center;padding:4px 13px 9px;column-gap:10px;background:#fff}.selectedTime>div{font-size:11px;color:#687a83}.selectedTime strong{grid-column:1;grid-row:2;font-size:27px;line-height:1.1;color:#273e49}.selectedTime>b{grid-column:2;grid-row:1/3;font-size:25px;color:#2d5266;white-space:nowrap}.selectedTime>b small{font-size:11px;font-weight:500}.selectedTime>span{grid-column:1;grid-row:3;font-size:10px;color:#647780}
-.chartStage{position:relative}.chartscroll{border-top:1px solid #dce3e6;border-bottom:1px solid #dce3e6;scrollbar-width:none;touch-action:pan-x pan-y;overscroll-behavior-x:contain}.chartscroll::-webkit-scrollbar{display:none}canvas{height:clamp(430px,62vh,680px)}
-.centerCursor{position:absolute;z-index:2;top:0;bottom:0;left:50%;width:2px;background:#e04e59;transform:translateX(-1px);pointer-events:none;opacity:.9}.centerCursor:before{content:"";position:absolute;top:0;left:-4px;border-left:5px solid transparent;border-right:5px solid transparent;border-top:8px solid #e04e59}
-.scrollhint{padding:6px 10px 3px;font-size:9px}.alerts{grid-template-columns:1fr;gap:7px;margin-top:9px}.alertbox{padding:9px;border-radius:9px}.alertbox h3{font-size:11px;margin-bottom:5px}.alertitem{font-size:10px;padding:5px 0}.foot{font-size:9px;margin:10px 3px}.status{font-size:10px}
-@media(min-width:600px){body{padding:16px 0}.wrap{min-height:calc(100vh - 32px);border-radius:16px;overflow:hidden}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="top">
     <div class="brand"><div class="logo">〽</div><div><div class="eyebrow">PERSONAL WEATHER LAB</div><h1>気圧予報モニター</h1></div></div>
-    <div class="topright"><span class="pill"><i class="dot"></i>Open-Meteo 接続</span><span class="pill">現在を中心に過去12時間＋今後7日間</span></div>
+    <div class="topright"><span class="pill"><i class="dot"></i>Open-Meteo 接続</span><span class="pill">7日先までの時間別予報</span></div>
   </header>
   <main class="panel" id="app">
     <div class="toolbar">
@@ -102,7 +85,7 @@ html,body{min-height:100%;background:#edf2f3}
         <span><i class="swatch" style="background:var(--red)"></i>警戒</span>
       </div>
     </div>
-    <div id="hourlyWrap" class="chartbox"><div class="charthead"><strong>気圧グラフ</strong><small>左右にスライドして時間を移動</small></div><div class="selectedTime"><div id="selectedDate">--/--（-）</div><strong id="selectedHour">--時</strong><b id="selectedPressure">---.- <small>hPa</small></b><span id="selectedLevel">---</span></div><div class="chartStage"><div class="chartscroll" id="hourlyScroll"><canvas id="hourlyChart"></canvas></div><div class="centerCursor"></div></div><div class="scrollhint"><span>← グラフを左右にスライド →</span><b>1時間ごと</b></div></div>
+    <div id="hourlyWrap" class="chartbox"><div class="charthead"><strong>時間ごとの気圧変化</strong><small>現在から7日先まで・左右にスクロール</small></div><div class="centerreadout"><div><div class="caption">画面中央のポイント</div><div class="when" id="centerTime">読み込み中</div></div><div class="reading" id="centerPressure">--- <span class="unit">hPa</span></div></div><div class="chartviewport"><div class="chartscroll" id="hourlyScroll"><canvas id="hourlyChart"></canvas></div><canvas id="axisLabels" class="axislabels" aria-hidden="true"></canvas><div class="centerline" aria-hidden="true"></div></div><div class="scrollhint"><span>← 左右にスクロール（中央線の位置の気圧を上に表示）</span><b>1時間ごとのデータ</b></div></div>
     <div class="alerts">
       <div class="alertbox"><h3>⚠ 気圧変化が大きい時間帯</h3><div id="alertlist"><div class="sub">データ取得後に表示します</div></div></div>
       <div class="alertbox"><h3>判定ルール</h3>
@@ -140,18 +123,16 @@ function weatherIcon(code){
 function parseLocal(s){return new Date(s)}
 function dateLabel(s,withTime=true){const d=parseLocal(s);return `${d.getMonth()+1}/${d.getDate()}${withTime?" "+String(d.getHours()).padStart(2,"0")+":00":""}`}
 function calc(){
- const h=state.data.hourly, p=h.pressure_msl, t=h.time, weather=h.weather_code||[];
+ const h=state.data.hourly, p=h.pressure_msl, t=h.time, weather=h.weather_code||[], temperature=h.temperature_2m||[];
  if(!Array.isArray(t)||!Array.isArray(p)||!t.length||!p.length) throw new Error("API応答に気圧データがありません");
- const rows=t.map((time,i)=>{const prev=i>=6?Number(p[i-6]):null;const value=Number(p[i]);const drop=prev==null||!Number.isFinite(value)||!Number.isFinite(prev)?0:prev-value;return {time,p:value,weather:weather[i],drop,level:level(drop)}}).filter(r=>Number.isFinite(r.p));
+ const rows=t.map((time,i)=>{const prev=i>=6?Number(p[i-6]):null;const value=Number(p[i]);const drop=prev==null||!Number.isFinite(value)||!Number.isFinite(prev)?0:prev-value;return {time,p:value,weather:weather[i],temp:Number(temperature[i]),drop,level:level(drop)}}).filter(r=>Number.isFinite(r.p));
  const nowTime=parseLocal(state.data.current.time);
- // 全期間を保持。表示窓はスクロール位置で前後12時間ずつ見せる。
  return {rows};
 }
 function draw(canvas,items){
  const dpr=window.devicePixelRatio||1,viewport=canvas.parentElement;
- const viewW=Math.max(300,viewport.clientWidth),left=48,right=14,top=98,bottom=42;
- // 表示領域に24時間（25時点）が収まる幅にする。
- const pointWidth=Math.max(8,(viewW-left-right)/24);
+ const viewW=Math.max(300,viewport.clientWidth),left=48,right=14,top=124,bottom=42;
+ const pointWidth=50;
  const w=Math.max(viewW,(items.length-1)*pointWidth+left+right);
  const h=canvas.clientHeight||360;
  canvas.style.width=w+"px";canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);
@@ -159,10 +140,18 @@ function draw(canvas,items){
  const cw=w-left-right,ch=h-top-bottom;c.clearRect(0,0,w,h);
  c.fillStyle="#fff";c.fillRect(0,0,w,h);
  if(!items.length)return;
- const vals=items.map(v=>v.p);
- const center=Number(state.data?.current?.pressure_msl);
- const base=Number.isFinite(center)?center:(vals[0]??1013);
- const min=base-10,max=base+10;
+ const vals=items.map(v=>v.p).filter(Number.isFinite);
+ const current=Number(state.data?.current?.pressure_msl);
+ const allVals=Number.isFinite(current)?vals.concat(current):vals;
+ const dataMin=Math.min(...allVals),dataMax=Math.max(...allVals);
+ // Forecast-driven vertical scale: always include every forecast point and leave a little breathing room.
+ const span=Math.max(4,dataMax-dataMin);
+ const padding=Math.max(1,span*0.08);
+ const rawMin=dataMin-padding,rawMax=dataMax+padding;
+ const roughStep=(rawMax-rawMin)/6;
+ const step=roughStep<=1?1:roughStep<=2?2:roughStep<=5?5:roughStep<=10?10:Math.ceil(roughStep/5)*5;
+ const min=Math.floor(rawMin/step)*step;
+ const max=Math.ceil(rawMax/step)*step;
  const y=v=>top+(max-v)/(max-min||1)*ch;
  const x=i=>left+i*pointWidth;
  {
@@ -182,8 +171,9 @@ function draw(canvas,items){
    // 頭痛ーる風：上段に日付、下段に時刻を分けた2段タイムライン。
    c.fillStyle="#eaf3f4";c.fillRect(0,0,w,top-5);
    c.fillStyle="#f6f9fa";c.fillRect(0,31,w,top-36);
+   c.fillStyle="#ffffff";c.fillRect(0,88,w,top-93);
    c.strokeStyle="#dce5e8";c.lineWidth=1;
-   c.beginPath();c.moveTo(0,29);c.lineTo(w,29);c.moveTo(0,55);c.lineTo(w,55);c.moveTo(0,top-5);c.lineTo(w,top-5);c.stroke();
+   c.beginPath();c.moveTo(0,29);c.lineTo(w,29);c.moveTo(0,55);c.lineTo(w,55);c.moveTo(0,88);c.lineTo(w,88);c.moveTo(0,top-5);c.lineTo(w,top-5);c.stroke();
    const weekday=["日","月","火","水","木","金","土"];
    let previousDate="";
    items.forEach((it,i)=>{
@@ -206,17 +196,32 @@ function draw(canvas,items){
        c.fillStyle="#536a73";c.textAlign="center";c.textBaseline="middle";
        c.font="11px system-ui";c.fillText(`${String(hour).padStart(2,"0")}:00`,xx,42);
        c.font="23px \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Noto Color Emoji\", sans-serif";
-       c.fillText(weatherIcon(it.weather),xx,77);
-       c.font="11px system-ui";
+       c.fillText(weatherIcon(it.weather),xx,72);
+       c.font="11px system-ui";c.fillStyle="#526b78";
+       if(Number.isFinite(it.temp))c.fillText(`${Math.round(it.temp)}°`,xx,107);
      }
    });
  }
- // pressure grid and labels
- c.font="12px system-ui";c.textAlign="right";c.textBaseline="middle";
- for(let j=0;j<=4;j++){const v=min+(max-min)*j/4,yy=y(v);c.strokeStyle="#cfd8df";c.lineWidth=1;c.beginPath();c.moveTo(left,yy);c.lineTo(w-right,yy);c.stroke();c.fillStyle="#47718f";c.fillText(v.toFixed(1),left-8,yy)}
+ // Pressure grid (step size adapts to the visible pressure range).
+ for(let v=min;v<=max+step*0.01;v+=step){const yy=y(v);c.strokeStyle="#cfd8df";c.lineWidth=1;c.beginPath();c.moveTo(left,yy);c.lineTo(w-right,yy);c.stroke()}
+ // Fixed pressure scale: draw labels on a separate overlay so they stay visible while the chart scrolls horizontally.
+ const axis=$("axisLabels"),aw=48;
+ axis.style.width=aw+"px";axis.style.height=h+"px";
+ axis.width=Math.round(aw*dpr);axis.height=Math.round(h*dpr);
+ const ac=axis.getContext("2d");ac.setTransform(dpr,0,0,dpr,0,0);
+ ac.clearRect(0,0,aw,h);ac.fillStyle="#fff";ac.fillRect(0,0,aw,h);
+ ac.fillStyle="#47718f";ac.textAlign="right";ac.textBaseline="middle";ac.font="12px system-ui";
+ for(let v=min;v<=max+step*0.01;v+=step){const yy=y(v);ac.fillText(v.toFixed(0),aw-7,yy)}
+ ac.textAlign="left";ac.textBaseline="bottom";ac.font="10px system-ui";ac.fillText("hPa",5,top-3);
  // Pressure curve
  c.beginPath();items.forEach((it,i)=>{const xx=x(i),yy=y(it.p);if(i===0)c.moveTo(xx,yy);else c.lineTo(xx,yy)});
  c.strokeStyle="#438edb";c.lineWidth=3;c.lineJoin="round";c.lineCap="round";c.stroke();
+ // Mark current hour on the hourly chart
+ {
+   const currentTime=state.data?.current?.time;
+   const idx=items.findIndex(v=>v.time.slice(0,13)===String(currentTime||"").slice(0,13));
+   if(idx>=0){const xx=x(idx),yy=y(items[idx].p);c.strokeStyle="#d14d5a";c.lineWidth=2;c.beginPath();c.moveTo(xx,top-5);c.lineTo(xx,h-bottom);c.stroke();c.beginPath();c.arc(xx,yy,5,0,Math.PI*2);c.fillStyle="#438edb";c.fill()}
+ }
  items.forEach((it,i)=>{
    const show=i%3===0||i===items.length-1;
    if(show){const xx=x(i),yy=y(it.p);c.beginPath();c.arc(xx,yy,3,0,Math.PI*2);c.fillStyle="#1769aa";c.fill()}
@@ -237,35 +242,24 @@ function render(){
  $("minmax").textContent=`最低 ${fmt(min)} / 最高 ${fmt(max)} hPa`;
  const lv=cur.level;$("nowlevel").innerHTML=`<span class="level ${["normal","mild","caution","danger"][lv]}">${labels[lv]}</span>`;
  $("nowhint").textContent=`直近6時間の低下 ${fmt(cur.drop)} hPa`;
- $("locname").textContent=state.name;$("coords").textContent=`緯度 ${state.lat.toFixed(3)} / 経度 ${state.lon.toFixed(3)} ・現在を中心に過去12時間＋今後7日間`;
+ $("locname").textContent=state.name;$("coords").textContent=`緯度 ${state.lat.toFixed(3)} / 経度 ${state.lon.toFixed(3)} ・現在から7日先まで`;
  $("updated").textContent=`取得：${new Date().toLocaleTimeString("ja-JP",{hour:"2-digit",minute:"2-digit"})}`;
  draw($("hourlyChart"),rows);
- const scrollBox=$("hourlyScroll");
+ const scrollBox=$("hourlyScroll"),chart=$("hourlyChart");
  const currentIndex=rows.findIndex(r=>r.time.slice(0,13)===nowHour);
- const leftPad=48,step=Math.max(8,(scrollBox.clientWidth-leftPad-14)/24);
+ const leftPad=48,step=50;
  scrollBox.scrollLeft=Math.max(0,leftPad+Math.max(0,currentIndex)*step-scrollBox.clientWidth/2);
- updateSelectedTime();
+ updateCenterReadout();
  const candidates=rows.filter((r,i)=>i>=6&&r.level>=1).sort((a,b)=>b.drop-a.drop).slice(0,5);
  $("alertlist").innerHTML=candidates.length?candidates.map(r=>`<div class="alertitem"><span>${dateLabel(r.time)}</span><span><b>${fmt(r.drop)} hPa低下</b> <i class="level ${["normal","mild","caution","danger"][r.level]}">${labels[r.level]}</i></span></div>`).join(""):'<div class="sub">大きな気圧低下の予報はありません。</div>';
- const okText=`取得成功：過去12時間＋今後7日間のデータを表示中。1画面に前後12時間を表示し、左右にスクロールできます。`;
+ updateCenterReadout();
+ const okText=`取得成功：${rows.length}時間分を表示中。気温・天気・気圧を現在から7日先まで確認できます。気圧グラフの縦軸は予報値に合わせて自動調整します。`;
  $("status").textContent=okText;$("topStatus").textContent=okText;$("topStatus").style.color="var(--green)";
 }
-function updateSelectedTime(){
- if(!state.data)return;
- const rows=calc().rows,box=$("hourlyScroll"),left=48,step=Math.max(8,(box.clientWidth-left-14)/24);
- const idx=Math.max(0,Math.min(rows.length-1,Math.round((box.scrollLeft+box.clientWidth/2-left)/step)));
- const r=rows[idx];if(!r)return;
- const d=parseLocal(r.time),wd=["日","月","火","水","木","金","土"];
- $("selectedDate").textContent=`${d.getMonth()+1}/${d.getDate()}（${wd[d.getDay()]}）`;
- $("selectedHour").textContent=`${d.getHours()}時`;
- $("selectedPressure").innerHTML=`${fmt(r.p)} <small>hPa</small>`;
- $("selectedLevel").textContent=`6時間の低下 ${fmt(r.drop)} hPa ・ ${labels[r.level]}`;
-}
-$("hourlyScroll").addEventListener("scroll",()=>{if(!window._timelineFrame){window._timelineFrame=requestAnimationFrame(()=>{window._timelineFrame=0;updateSelectedTime()})}});
 async function load(){
  $("status").textContent="予報データを取得しています…";$("topStatus").textContent="Open-Meteoから気圧データを取得しています…";$("status").classList.remove("error");$("topStatus").style.color="var(--muted)";$("refresh").disabled=true;
  try{
-  const url=`https://api.open-meteo.com/v1/forecast?latitude=${state.lat}&longitude=${state.lon}&hourly=pressure_msl,weather_code&current=pressure_msl&past_hours=12&forecast_days=7&timezone=auto`;
+  const url=`https://api.open-meteo.com/v1/forecast?latitude=${state.lat}&longitude=${state.lon}&hourly=pressure_msl,weather_code,temperature_2m&current=pressure_msl&past_hours=24&forecast_hours=168&timezone=auto`;
   const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),15000);
   let res;try{res=await fetch(url,{signal:controller.signal,cache:"no-store"})}finally{clearTimeout(timer)}
   const raw=await res.text();let data;
@@ -290,6 +284,15 @@ async function searchPlace(){
  }catch(e){$("status").textContent=e.message;$("status").classList.add("error");$("topStatus").textContent="地域検索エラー："+e.message;$("topStatus").style.color="var(--red)"}
 }
 $("refresh").addEventListener("click",load);$("find").addEventListener("click",searchPlace);$("place").addEventListener("keydown",e=>{if(e.key==="Enter")searchPlace()});
+function updateCenterReadout(){
+ if(!state.data)return;
+ const rows=calc().rows,box=$("hourlyScroll"),contentX=box.scrollLeft+box.clientWidth/2;
+ const index=Math.max(0,Math.min(rows.length-1,Math.round((contentX-48)/50)));
+ const point=rows[index];if(!point)return;
+ $("centerTime").textContent=dateLabel(point.time)+" の予報";
+ $("centerPressure").innerHTML=`${fmt(point.p)} <span class="unit">hPa</span>`;
+}
+$("hourlyScroll").addEventListener("scroll",updateCenterReadout,{passive:true});
 let resizeTimer;window.addEventListener("resize",()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(state.data)render()},120)});
 load();
 </script>
